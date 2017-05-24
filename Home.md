@@ -6,7 +6,8 @@ Welcome to wiki of "Neue Roboter Braucht da Land" (maybe new name soon :D) !
 - NOR
 - NORBERT Nuremberg Open Robotics better extendable robot technology
 - Morty, Rick
- - Morty - Morty Open Robotics TechnologY
+- Morty - Morty Open Robotics TechnologY
+- Morty - Maboulous Open Robotics TechnologY
 
 
 # tmp: Finding Robot Name
