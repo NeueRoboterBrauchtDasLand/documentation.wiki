@@ -2,14 +2,16 @@
 
 
 ## Chat
-We use Slack
+- Slack -> nrbdl.slack.com
 
+## Voice Chat
+- Teamspeak -> www.schmiddey.de -> channel NeueRoboterBrauchtdasLand -> pw nrbdl (must be created, also for CounterStrike :D)
 
-## Managment
+## Project Managment
 - Trello ++
 - Redmine maybe
 
 
 ## Calender
-Google -> Ask schmiddey
+- Google -> Ask schmiddey
 todo -> public access for calendar?
