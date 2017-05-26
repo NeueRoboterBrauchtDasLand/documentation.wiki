@@ -13,5 +13,4 @@
 
 
 ## Calender
-- Google -> Ask schmiddey
-todo -> public access for calendar?
+- Google -> Ask schmiddey -> public access for calendar?
