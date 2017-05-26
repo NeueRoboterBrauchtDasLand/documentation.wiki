@@ -6,5 +6,10 @@ We use Slack
 
 
 ## Managment
-- Trello maybe
+- Trello ++
 - Redmine maybe
+
+
+## Calender
+Google -> Ask schmiddey
+todo -> public access for calendar?
